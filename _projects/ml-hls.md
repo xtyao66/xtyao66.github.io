@@ -13,7 +13,8 @@ tuned for CPUs and serves FPGA back ends poorly. With the [CAAD Lab](https://www
 learned agent choose the LLVM pass sequence instead, rewarded by the quality of the resulting
 hardware, and compared supervised and reinforcement-learning approaches using RNN, Transformer, and
 GNN models of the program.
-[Paper (PDF)](https://www.bu.edu/caadlab/Shahzad22.pdf) ·
+[Paper (IEEE Xplore)](https://doi.org/10.1109/LLVM-HPC56686.2022.00007) ·
+[PDF](https://www.bu.edu/caadlab/Shahzad22.pdf) ·
 [Red Hat Collaboratory project (2022)](https://www.bu.edu/rhcollab/2022/04/14/red-hat-collaboratory-announces-2022-student-research-projects/) ·
 [Red Hat Research project page](https://research.redhat.com/blog/research_project/practical-programming-of-fpgas-with-open-source-tools/)
 

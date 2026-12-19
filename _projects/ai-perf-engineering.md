@@ -33,6 +33,7 @@ ACBench turns merged performance pull requests from six production Go codebases 
 agent proposes patches over several rounds; each patch is applied, tested, and benchmarked against
 the human fix. Because a retry gives the model both new information and another chance, ACBench
 compares error-guided and generic retry at an equal proposal budget to separate the two.
+[Paper (IEEE Xplore)](https://doi.org/10.1109/HPEC72120.2026.11802052) ·
 [PDF](https://ieee-hpec.org/wp-content/uploads/2026/09/266.pdf) ·
 [Code](https://github.com/xtyao66/acbench)
 
@@ -44,6 +45,7 @@ A runtime reward tells a reinforcement-learning search whether a GPU kernel got 
 This work studies RL-guided optimization of [Triton](https://triton-lang.org/) kernels on
 [NVIDIA Blackwell](https://www.nvidia.com/en-us/data-center/gb200-nvl72/), looking at how changes carry through the compiler
 to the final machine code, to understand when and why an optimization helps.
+[Paper (IEEE Xplore)](https://doi.org/10.1109/HPEC72120.2026.11802137) ·
 [PDF](https://ieee-hpec.org/wp-content/uploads/2026/09/267.pdf)
 
 {% include diagrams/rl-gpu-compiler.svg %}

@@ -34,6 +34,7 @@ only by adding GPUs. A switch-attached memory pool, proposed in prior work, can 
 parameters to GPUs, reduces gradients back, and an optimizer beside the pool applies the update.
 PoolStateLens is a measurement-grounded model, built on [GB200 NVL72](https://www.nvidia.com/en-us/data-center/gb200-nvl72/) measurements and [ASTRA-sim](https://github.com/astra-sim/astra-sim) checks, that asks how
 fast such a pool must be to keep up with FSDP.
+[Paper (IEEE Xplore)](https://doi.org/10.1109/HPEC72120.2026.11802071) ·
 [PDF](https://ieee-hpec.org/wp-content/uploads/2026/09/327.pdf)
 
 {% include diagrams/poolstatelens.svg %}
