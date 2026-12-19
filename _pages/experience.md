@@ -10,7 +10,7 @@ nav_order: 4
 <div class="xp">
 
   <div class="xp-item">
-    <div class="xp-when">May 2026 – Aug 2026</div>
+    <div class="xp-when">May 2026 – Dec 2026</div>
     <div class="xp-role">AI Research Scientist Intern</div>
     <div class="xp-org"><a href="https://www.arm.com/">Arm</a> <span class="xp-where">· Seattle, WA</span></div>
     <ul>
