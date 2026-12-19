@@ -38,6 +38,8 @@ I have interned at **[Arm](https://www.arm.com/)** as an AI Research Scientist I
 disaggregated LLM inference runtime that, on models of up to 2.4T parameters across 36 GB200 GPUs, reached up to 67% higher
 throughput than vLLM, and at **[Amazon Web Services](https://aws.amazon.com/)** as an Applied Scientist Intern, where I
 built [KernelSight-LM](https://arxiv.org/abs/2606.28565), a kernel-level LLM inference simulator.
+Arm also featured my summer internship in its [*Life at Arm*](https://www.youtube.com/watch?v=PABXr2Nf3zg) spotlight video,
+where I talk about turning research ideas into real systems and collaborating across teams.
 More in [experience]({{ '/experience/' | relative_url }}) and the [CV]({{ '/cv/' | relative_url }}).
 
 **Research interests:** LLM training and inference systems · SmartNIC/FPGA acceleration ·

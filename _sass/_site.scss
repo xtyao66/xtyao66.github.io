@@ -133,6 +133,23 @@ figure.diagram {
     margin-right: 0.9rem;
     font-size: 0.9rem;
   }
+  .xp-video {
+    margin: 0.9rem 0 0;
+    max-width: 560px;
+
+    iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 1px solid var(--global-divider-color);
+      border-radius: 8px;
+      display: block;
+    }
+    figcaption {
+      font-size: 0.85rem;
+      color: var(--global-text-color-light);
+      margin-top: 0.4rem;
+    }
+  }
 }
 
 // ---------------------------------------------------------------------------

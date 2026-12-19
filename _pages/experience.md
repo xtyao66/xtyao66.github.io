@@ -19,6 +19,18 @@ nav_order: 4
       <li>Evaluated on models of up to <strong>2.4T parameters</strong> across 36 GB200 GPUs in an <a href="https://www.nvidia.com/en-us/data-center/gb200-nvl72/">NVL72</a> system: up to <strong>67% higher token throughput</strong> and up to <strong>28% lower p99 inter-token latency</strong> than vLLM.</li>
     </ul>
     <div class="xp-tags"><span class="xp-tag">LLM inference</span><span class="xp-tag">disaggregated serving</span><span class="xp-tag">MoE</span><span class="xp-tag">GB200 NVL72</span><span class="xp-tag">vLLM</span></div>
+    <div class="xp-links"><a href="https://www.youtube.com/watch?v=PABXr2Nf3zg">Life at Arm (video)</a></div>
+    <figure class="xp-video">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/PABXr2Nf3zg"
+        title="Life at Arm: How far could your ideas go?"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+      <figcaption>Arm featured my summer internship in its <em>Life at Arm</em> spotlight video, talking about working on AI research, turning ideas into real systems, and collaborating across teams.</figcaption>
+    </figure>
   </div>
 
   <div class="xp-item">
